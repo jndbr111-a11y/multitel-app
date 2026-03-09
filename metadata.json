@@ -1,0 +1,5 @@
+{
+  "name": "Multitel Meeting Recorder",
+  "description": "A comprehensive meeting assistant for Multitel featuring AI-powered transcription (English/Afrikaans), sentiment analysis, executive summaries, action item tracking, and calendar integration.",
+  "requestFramePermissions": ["microphone"]
+}
